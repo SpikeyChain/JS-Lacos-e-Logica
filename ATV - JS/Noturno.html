@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATV - JS</title>
+
+    <link ref="stylesheet" href="css;NoturnoStyle.css">
+
+</head>
+<body>
+    
+    <button type="button" id="botao-a" onclick=
+    "document.body.style.background='black', 
+    document.body.style.color='white', 
+    document.getElementById('botao-a').style.display='none',/*Sumir*/
+    document.getElementById('botao-d').style.display='block' /*Aparecer*/">Ativar Modo Noturno</button>
+
+    <button type="button" id="botao-d" onclick=
+    "document.body.style.background='white', 
+    document.body.style.color='black', 
+    document.getElementById('botao-d').style.display='none',
+    document.getElementById('botao-a').style.display='block'">Desativar Modo Noturno</button>
+
+    <h2>Mudar a cort do texto com um botão!</h2>
+
+    <p id="cor">Mudar a cor deste testo.</p>
+
+    <button typle="button" onclick="document.getElementById('cor').style.color= 'blue'">Mudar cor do texto</button>
+
+    <p id="fonte">Mudar tamnanho da Fonte</p>
+
+    <button type="button" onclick="document.getElementById('fonte')"></button>
+
+    <script src="js/script.js"></script>
+    
+</body>
+</html>
